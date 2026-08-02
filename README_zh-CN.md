@@ -106,3 +106,7 @@ python Predict.py --model_name cat_dog_ResNet_model --batch_size 32
 ```Bash
 python Predict.py --model_name cat_dog_CNN_model --batch_size 32
 ```
+
+## 开源协议
+
+本项目基于 MIT License 开源，允许自由使用、修改和分发。详细条款请见 [LICENSE](./LICENSE) 文件。
