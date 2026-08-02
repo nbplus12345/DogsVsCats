@@ -106,8 +106,3 @@ python Predict.py --model_name cat_dog_ResNet_model --batch_size 32
 ```Bash
 python Predict.py --model_name cat_dog_CNN_model --batch_size 32
 ```
-## 后续计划 (To-Do)
-- [ ] 引入分层抽样，保证训练集各类公平，防止偏科
-- [ ] 在模型的保存上采用 Top-K 保存策略，引入断点续训
-- [ ] 尝试更多的图像增强方法 (如 Cutout)
-- [ ] 代码工业化，包括分类更详细的目录和配置与代码解耦等
